@@ -1,0 +1,454 @@
+{
+  "counts": {
+    "neither": 20797667,
+    "inst_only": 195230,
+    "both": 2587050,
+    "prefix_only": 374100
+  },
+  "with_insdc_acs": {
+    "neither": 3059338,
+    "inst_only": 178133,
+    "both": 2297629,
+    "prefix_only": 300209
+  },
+  "sampleid_looks_accession": {
+    "neither": 66290,
+    "inst_only": 193464,
+    "both": 2504429,
+    "prefix_only": 258487
+  },
+  "gb_prefix_families": {
+    "GBART1": 11100,
+    "GBART2": 11100,
+    "GBART3": 11100,
+    "GBART5": 11100,
+    "GBART6": 11100,
+    "GBCAA1": 11100,
+    "GBCAA2": 11100,
+    "GBCAA3": 11100,
+    "GBCAB1": 11100,
+    "GBCAB2": 11100,
+    "GBCAB3": 11100,
+    "GBCIN1": 11100,
+    "GBINV1": 11100,
+    "GBINV2": 11100,
+    "GBNEM1": 11100,
+    "GBART4": 11099,
+    "GBINV3": 11087,
+    "GBCOC1": 10872,
+    "GBDTA1": 8796,
+    "GBART7": 8508,
+    "GBCHO1": 7565,
+    "GBCAB4": 4407,
+    "GBNEM2": 3445,
+    "GBCOU1": 1533,
+    "GBINV4": 1282,
+    "GBCIN2": 1258,
+    "GBCOC3": 1188,
+    "GBCOC4": 1185,
+    "GBCOC2": 1184,
+    "GBCOC8": 1184
+  },
+  "inst_of_prefix_only": {
+    "(empty)": 280860,
+    "Bavarian State Collection of Zoology": 55911,
+    "Zoologisches Forschungsmuseum Alexander Koenig": 13536,
+    "University of Guelph": 8787,
+    "Centre for Biodiversity Genomics": 5606,
+    "Herbarium of South China Botanical Garden": 1861,
+    "Museum d'Histoire Naturelle of Geneva": 1452,
+    "Canadian Wildlife Service": 917,
+    "University of Nottingham": 902,
+    "Nagoya City University, Graduate School of Natural Sciences": 810,
+    "Naturhistorisches Museum Wien": 635,
+    "Senckenberg Deutsches Entomologisches Institut": 455,
+    "University of Northern British Columbia": 272,
+    "Canadian National Collection of Insects, Arachnids and Nemat": 241,
+    "Research Collection of Oliver Niehuis": 191,
+    "Staatliches Museum fur Naturkunde, Stuttgart": 168,
+    "Agriculture and Agri-Food Canada, Canadian Collection of Fun": 156,
+    "Private Collection of Oliver Niehuis": 137,
+    "Research Collection of Jonathan Witt": 129,
+    "Research Collection of Alfred Haslberger": 117,
+    "Universidad del Magdalena, Centro de Colecciones Biologicas": 96,
+    "Zentrum fur Biodokumentation des Saarlandes": 84,
+    "Bernardino Rivadavia Natural Sciences Museum": 82,
+    "Departamento de Ciencias Biologicas y Biodiversidad, Laborat": 77,
+    "Nagoya City University, Graduate School of Science": 60,
+    "University of Washington, Fish Collection": 56,
+    "El Colegio de la Frontera Sur, Unidad Chetumal": 53,
+    "University of California, Berkeley, Museum of Vertebrate Zoo": 46,
+    "Research Collection of Theo Gruenewald": 41,
+    "Centraalbureau voor Schimmelcultures": 34
+  },
+  "examples": {
+    "both": [
+      {
+        "processid": "GBA0001-06",
+        "sampleid": "AB114300",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": "AB114300"
+      },
+      {
+        "processid": "GBA0021-06",
+        "sampleid": "DQ993154",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": "DQ993154"
+      },
+      {
+        "processid": "GBA0003-06",
+        "sampleid": "AF031284",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": "AF031284"
+      },
+      {
+        "processid": "GBA0006-06",
+        "sampleid": "AJ270997",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": "AJ270997"
+      },
+      {
+        "processid": "GBA0002-06",
+        "sampleid": "AF002653",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": "AF002653"
+      },
+      {
+        "processid": "GBA0015-06",
+        "sampleid": "AY731173",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": "AY731173"
+      },
+      {
+        "processid": "GBA0026-06",
+        "sampleid": "NC_005306",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": "NC_005306"
+      },
+      {
+        "processid": "GBA0007-06",
+        "sampleid": "AJ319740",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": "AJ319740"
+      },
+      {
+        "processid": "GBA0008-06",
+        "sampleid": "AJ319742",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": "AJ319742"
+      },
+      {
+        "processid": "GBA10995-13",
+        "sampleid": "JX868336",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": "JX868336"
+      },
+      {
+        "processid": "GBA10996-13",
+        "sampleid": "JX868335",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": "JX868335"
+      },
+      {
+        "processid": "GBA10997-13",
+        "sampleid": "JX868334",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": "JX868334"
+      },
+      {
+        "processid": "GBA10998-13",
+        "sampleid": "JX868333",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": "JX868333"
+      },
+      {
+        "processid": "GBA10999-13",
+        "sampleid": "JX868332",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": "JX868332"
+      },
+      {
+        "processid": "GBA12793-13",
+        "sampleid": "JF269186",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": "JF269186"
+      }
+    ],
+    "inst_only": [
+      {
+        "processid": "ABET006-20",
+        "sampleid": "MT253707",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "ABET007-20",
+        "sampleid": "MT253706",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "ABET001-20",
+        "sampleid": "LC534418",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "ABET002-20",
+        "sampleid": "MT198652",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "ABET003-20",
+        "sampleid": "MT253710",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "ABET004-20",
+        "sampleid": "MT253709",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "ABET005-20",
+        "sampleid": "MT253708",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "ABET008-20",
+        "sampleid": "MT253705",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "ABET009-20",
+        "sampleid": "MT253704",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "ABET010-20",
+        "sampleid": "MT253703",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "ABET011-20",
+        "sampleid": "MT253702",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "ABET012-20",
+        "sampleid": "MT253701",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "ABET013-20",
+        "sampleid": "MT253700",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "ABET014-20",
+        "sampleid": "MT253699",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "ABET015-20",
+        "sampleid": "MT253698",
+        "inst": "Mined from GenBank, NCBI",
+        "insdc_acs": ""
+      }
+    ],
+    "prefix_only": [
+      {
+        "processid": "GB028-08",
+        "sampleid": "Google028",
+        "inst": "Centre for Biodiversity Genomics",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "GB029-08",
+        "sampleid": "Google029",
+        "inst": "Centre for Biodiversity Genomics",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "GBA1092-04",
+        "sampleid": "50812329",
+        "inst": "",
+        "insdc_acs": "NC_006081"
+      },
+      {
+        "processid": "GBA1093-04",
+        "sampleid": "22535996",
+        "inst": "",
+        "insdc_acs": "AF531752"
+      },
+      {
+        "processid": "GBA1096-04",
+        "sampleid": "22535976",
+        "inst": "",
+        "insdc_acs": "AF531742"
+      },
+      {
+        "processid": "GBA1097-04",
+        "sampleid": "27752740",
+        "inst": "",
+        "insdc_acs": "AY174366"
+      },
+      {
+        "processid": "GBA1177-04",
+        "sampleid": "14161905",
+        "inst": "",
+        "insdc_acs": "AF255777"
+      },
+      {
+        "processid": "GBA1188-04",
+        "sampleid": "20136686",
+        "inst": "",
+        "insdc_acs": "AF493624"
+      },
+      {
+        "processid": "GBA1190-04",
+        "sampleid": "37677491",
+        "inst": "",
+        "insdc_acs": "AY327387"
+      },
+      {
+        "processid": "GBA1201-04",
+        "sampleid": "22038026",
+        "inst": "",
+        "insdc_acs": "AF501573"
+      },
+      {
+        "processid": "GBA1250-04",
+        "sampleid": "47604817",
+        "inst": "",
+        "insdc_acs": "AB126701"
+      },
+      {
+        "processid": "GBA1257-04",
+        "sampleid": "46988933",
+        "inst": "",
+        "insdc_acs": "AY595671"
+      },
+      {
+        "processid": "GBA1269-04",
+        "sampleid": "47457831",
+        "inst": "",
+        "insdc_acs": "AB091772"
+      },
+      {
+        "processid": "GBA002-04",
+        "sampleid": "2641183",
+        "inst": "",
+        "insdc_acs": "AF031301"
+      },
+      {
+        "processid": "GBA021-04",
+        "sampleid": "2231785",
+        "inst": "",
+        "insdc_acs": "U92670"
+      }
+    ],
+    "neither": [
+      {
+        "processid": "AANIC003-10",
+        "sampleid": "ANIC Gen No. 003924",
+        "inst": "Australian National Insect Collection",
+        "insdc_acs": "JF840047"
+      },
+      {
+        "processid": "AANIC002-10",
+        "sampleid": "ANIC Gen No. 003923",
+        "inst": "Australian National Insect Collection",
+        "insdc_acs": "JN274847"
+      },
+      {
+        "processid": "AANIC058-10",
+        "sampleid": "ANIC Gen No. 003979",
+        "inst": "Australian National Insect Collection",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "AANIC061-10",
+        "sampleid": "ANIC Gen No. 003982",
+        "inst": "Australian National Insect Collection",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "AANIC062-10",
+        "sampleid": "ANIC Gen No. 003983",
+        "inst": "Australian National Insect Collection",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "AANIC069-10",
+        "sampleid": "ANIC Gen No. 003990",
+        "inst": "Australian National Insect Collection",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "AANIC072-10",
+        "sampleid": "ANIC Gen No. 003993",
+        "inst": "Australian National Insect Collection",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "AANIC073-10",
+        "sampleid": "ANIC Gen No. 003994",
+        "inst": "Australian National Insect Collection",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "AANIC074-10",
+        "sampleid": "ANIC Gen No. 003995",
+        "inst": "Australian National Insect Collection",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "AANIC076-10",
+        "sampleid": "ANIC Gen No. 003997",
+        "inst": "Australian National Insect Collection",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "AANIC077-10",
+        "sampleid": "ANIC Gen No. 003998",
+        "inst": "Australian National Insect Collection",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "AANIC078-10",
+        "sampleid": "ANIC Gen No. 003999",
+        "inst": "Australian National Insect Collection",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "AANIC080-10",
+        "sampleid": "ANIC Gen No. 004201",
+        "inst": "Australian National Insect Collection",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "AANIC082-10",
+        "sampleid": "ANIC Gen No. 004203",
+        "inst": "Australian National Insect Collection",
+        "insdc_acs": ""
+      },
+      {
+        "processid": "AANIC083-10",
+        "sampleid": "ANIC Gen No. 004204",
+        "inst": "Australian National Insect Collection",
+        "insdc_acs": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,502 @@
+rank,taxon,total_records,imported,imported_pct,deposited,deposited_pct,exclusive_to_bold,exclusive_pct,shared_with_insdc_pct,top_native_institution,top_native_share_of_total
+phylum,Arthropoda,20827583,1120488,5.38,2774864,13.32,16932231,81.3,18.7,Centre for Biodiversity Genomics,76.61
+class,Insecta,19254415,807463,4.19,2466370,12.81,15980582,83.0,17.0,Centre for Biodiversity Genomics,78.44
+order,Diptera,10686915,204706,1.92,1099192,10.29,9383017,87.8,12.2,Centre for Biodiversity Genomics,89.67
+order,Hymenoptera,2894228,113323,3.92,359714,12.43,2421191,83.66,16.34,Centre for Biodiversity Genomics,76.69
+order,Lepidoptera,2268205,140681,6.2,577968,25.48,1549556,68.32,31.68,Centre for Biodiversity Genomics,40.71
+order,Coleoptera,1421646,156506,11.01,164801,11.59,1100339,77.4,22.6,Centre for Biodiversity Genomics,65.45
+order,Hemiptera,1225999,94470,7.71,119506,9.75,1012023,82.55,17.45,Centre for Biodiversity Genomics,80.93
+phylum,Chordata,907501,500775,55.18,226074,24.91,180652,19.91,80.09,,4.16
+class,Arachnida,660645,89159,13.5,182514,27.63,388972,58.88,41.12,Centre for Biodiversity Genomics,67.59
+phylum,Tracheophyta,537942,262498,48.8,111144,20.66,164300,30.54,69.46,Herbarium of South China Botanical Garden,3.23
+class,Teleostei,438008,225171,51.41,111380,25.43,101457,23.16,76.84,"CSIRO, Australian National Fish Collection",3.2
+class,Magnoliopsida,393765,184285,46.8,84949,21.57,124531,31.63,68.37,Herbarium of South China Botanical Garden,4.05
+phylum,Mollusca,330737,219738,66.44,56634,17.12,54365,16.44,83.56,,6.74
+class,Collembola,322538,6252,1.94,55094,17.08,261192,80.98,19.02,Centre for Biodiversity Genomics,86.48
+phylum,Unspecified,279196,8209,2.94,155,0.06,270832,97.0,3.0,,97.04
+class,Malacostraca,253997,145875,57.43,47657,18.76,60465,23.81,76.19,,5.26
+order,Araneae,247391,33446,13.52,82860,33.49,131085,52.99,47.01,Centre for Biodiversity Genomics,56.48
+order,Entomobryomorpha,234559,4165,1.78,39346,16.77,191048,81.45,18.55,Centre for Biodiversity Genomics,88.58
+class,Gastropoda,232038,151732,65.39,42549,18.34,37757,16.27,83.73,Museum national d'Histoire naturelle,7.13
+phylum,Ascomycota,228044,191801,84.11,8293,3.64,27950,12.26,87.74,"Brigham Young University, Herbarium of Non-Vascular Cryptogams",1.87
+class,Mammalia,193784,138505,71.47,39027,20.14,16252,8.39,91.61,Royal Ontario Museum,10.72
+order,Psocodea,185539,6696,3.61,15505,8.36,163338,88.03,11.97,Centre for Biodiversity Genomics,91.88
+phylum,Annelida,143655,48432,33.71,48384,33.68,46839,32.61,67.39,University of Gothenburg,7.76
+phylum,Basidiomycota,135604,95643,70.53,15211,11.22,24750,18.25,81.75,"University of Oslo, Natural History Museum",6.97
+order,Decapoda,125186,88605,70.78,14889,11.89,21692,17.33,82.67,,5.0
+class,Liliopsida,122121,64225,52.59,22207,18.18,35689,29.22,70.78,"Canadian Museum of Nature, National Herbarium of Canada",3.45
+order,Orthoptera,120582,22209,18.42,20859,17.3,77514,64.28,35.72,Centre for Biodiversity Genomics,49.01
+order,Trichoptera,115585,7870,6.81,46858,40.54,60857,52.65,47.35,Centre for Biodiversity Genomics,49.27
+order,Trombidiformes,114276,10751,9.41,37735,33.02,65790,57.57,42.43,Centre for Biodiversity Genomics,75.38
+class,Agaricomycetes,109962,78142,71.06,14047,12.77,17773,16.16,83.84,"University of Oslo, Natural History Museum",8.55
+order,Primates,82651,77559,93.84,4805,5.81,287,0.35,99.65,,5.69
+order,Amphipoda,79669,32816,41.19,22707,28.5,24146,30.31,69.69,"University of Lodz, Department of Invertebrate Zoology and Hydrobiolog",8.45
+class,Bivalvia,75631,53298,70.47,10430,13.79,11903,15.74,84.26,,9.15
+class,Clitellata,75288,25421,33.77,29371,39.01,20496,27.22,72.78,University of Gothenburg,14.8
+order,Thysanoptera,73445,7030,9.57,12594,17.15,53821,73.28,26.72,Centre for Biodiversity Genomics,81.93
+order,Cypriniformes,73227,42689,58.3,15512,21.18,15026,20.52,79.48,Hongshui River Rare Fish Conservation Center,3.9
+class,Sordariomycetes,70453,66302,94.11,1026,1.46,3125,4.44,95.56,"Universitat Rovira i Virgili, Facultat de Medicina i Ciencies de la Sa",0.78
+class,Aves,69722,32161,46.13,21603,30.98,15958,22.89,77.11,"Smithsonian Institution, National Museum of Natural History",6.32
+order,Sarcoptiformes,66919,6497,9.71,34641,51.77,25781,38.53,61.47,Centre for Biodiversity Genomics,77.89
+class,Polychaeta,64911,22018,33.92,18536,28.56,24357,37.52,62.48,,10.9
+phylum,Nematoda,63021,32713,51.91,24513,38.9,5795,9.2,90.8,,37.5
+class,Amphibia,60088,40260,67.0,11900,19.8,7928,13.19,86.81,,4.57
+order,Poales,60015,21323,35.53,14608,24.34,24084,40.13,59.87,"Canadian Museum of Nature, National Herbarium of Canada",6.96
+order,Blattodea,56798,9534,16.79,2790,4.91,44474,78.3,21.7,Centre for Biodiversity Genomics,71.08
+phylum,Platyhelminthes,56163,33788,60.16,10018,17.84,12357,22.0,78.0,University of Guelph,15.66
+phylum,Echinodermata,55914,25997,46.49,11711,20.94,18206,32.56,67.44,British Antarctic Survey,8.91
+order,Agaricales,55218,33000,59.76,9661,17.5,12557,22.74,77.26,"University of Oslo, Natural History Museum",13.04
+order,Perciformes,53898,25128,46.62,16548,30.7,12222,22.68,77.32,"CSIRO, Australian National Fish Collection",3.93
+order,Anura,51491,33994,66.02,10809,20.99,6688,12.99,87.01,"Smithsonian Institution, National Museum of Natural History",4.41
+phylum,Rhodophyta,51250,15320,29.89,26112,50.95,9818,19.16,80.84,"University of New Brunswick, Fredericton",47.87
+class,Chromadorea,49346,29659,60.1,15805,32.03,3882,7.87,92.13,,30.42
+phylum,Cnidaria,49187,26585,54.05,8577,17.44,14025,28.51,71.49,,15.3
+order,Stylommatophora,47138,32412,68.76,8219,17.44,6507,13.8,86.2,Centre for Biodiversity Genomics,5.61
+order,Mesostigmata,46771,7904,16.9,15570,33.29,23297,49.81,50.19,Centre for Biodiversity Genomics,74.52
+class,Florideophyceae,46556,12905,27.72,24459,52.54,9192,19.74,80.26,"University of New Brunswick, Fredericton",49.48
+order,Ephemeroptera,46250,11602,25.09,14715,31.82,19933,43.1,56.9,Centre for Biodiversity Genomics,18.11
+order,Symphypleona,45869,469,1.02,8364,18.23,37036,80.74,19.26,Centre for Biodiversity Genomics,87.43
+order,Rhabditida,44453,28834,64.86,12425,27.95,3194,7.19,92.81,,26.77
+phylum,Chytridiomycota,43297,43218,99.82,3,0.01,76,0.18,99.82,,0.17
+class,Dothideomycetes,42095,40007,95.04,393,0.93,1695,4.03,95.97,"Universitat Rovira i Virgili, Facultat de Medicina i Ciencies de la Sa",2.0
+order,Asterales,41516,20812,50.13,8428,20.3,12276,29.57,70.43,"University of Guelph, OAC Herbarium",3.78
+order,Littorinimorpha,41271,29592,71.7,5235,12.68,6444,15.61,84.39,,6.91
+order,Crassiclitellata,41200,14293,34.69,14083,34.18,12824,31.13,68.87,"Universite Montpellier, CEFE Lab",9.48
+order,Fabales,38461,17613,45.79,7028,18.27,13820,35.93,64.07,Area de Conservacion Guanacaste,4.32
+order,Asparagales,38016,26726,70.3,4665,12.27,6625,17.43,82.57,Atlanta Botanical Garden,3.77
+order,Passeriformes,37683,16011,42.49,12388,32.87,9284,24.64,75.36,"Smithsonian Institution, National Museum of Natural History",7.17
+order,Neuroptera,37625,3193,8.49,6038,16.05,28394,75.47,24.53,Centre for Biodiversity Genomics,69.33
+phylum,Streptophyta,37390,37373,99.95,15,0.04,2,0.01,99.99,Rajiv Gandhi University,0.04
+class,Reptilia,36672,23618,64.4,7643,20.84,5411,14.76,85.24,"Smithsonian Institution, National Museum of Natural History",6.29
+class,Copepoda,35990,18914,52.55,5717,15.88,11359,31.56,68.44,Centre for Biodiversity Genomics,16.7
+order,Lamiales,35439,18144,51.2,6862,19.36,10433,29.44,70.56,Herbarium of South China Botanical Garden,3.28
+order,Rodentia,34558,16912,48.94,11707,33.88,5939,17.19,82.81,Royal Ontario Museum,18.91
+order,Isopoda,34306,15007,43.74,8396,24.47,10903,31.78,68.22,Centre for Biodiversity Genomics,11.3
+order,Hypocreales,34248,32228,94.1,555,1.62,1465,4.28,95.72,"Universitat Rovira i Virgili, Facultat de Medicina i Ciencies de la Sa",1.05
+order,Neogastropoda,34170,14385,42.1,14868,43.51,4917,14.39,85.61,Museum national d'Histoire naturelle,36.46
+order,Chiroptera,34157,11292,33.06,17698,51.81,5167,15.13,84.87,Royal Ontario Museum,37.44
+order,Odonata,32995,11608,35.18,9894,29.99,11493,34.83,65.17,Centre for Biodiversity Genomics,16.18
+order,Siluriformes,31236,18156,58.13,5223,16.72,7857,25.15,74.85,Universidade Estadual de Londrina,4.38
+order,Squamata,31209,19235,61.63,7283,23.34,4691,15.03,84.97,"Smithsonian Institution, National Museum of Natural History",7.18
+order,Malpighiales,30717,13439,43.75,6214,20.23,11064,36.02,63.98,"Universiti Brunei Darussalam, Herbarium",4.99
+class,Eurotiomycetes,30494,25086,82.27,1498,4.91,3910,12.82,87.18,CBS-KNAW Fungal Biodiversity Centre,3.31
+class,Elasmobranchii,30294,16676,55.05,7269,23.99,6349,20.96,79.04,"CSIRO, Australian National Fish Collection",7.13
+order,Caryophyllales,27705,12797,46.19,5403,19.5,9505,34.31,65.69,Herbarium of South China Botanical Garden,4.2
+order,Gobiiformes,27665,13200,47.71,8273,29.9,6192,22.38,77.62,"Indonesian Institute of Sciences, Research Centre for Biology",6.32
+phylum,Bryophyta,26838,15492,57.72,577,2.15,10769,40.13,59.87,"Canadian Museum of Nature, Natural Heritage Collection",13.41
+order,Plecoptera,26594,6266,23.56,7820,29.41,12508,47.03,52.97,Centre for Biodiversity Genomics,18.6
+order,Rosales,26324,9833,37.35,7931,30.13,8560,32.52,67.48,Forestry and Forest Products Research Institute,9.02
+class,Lecanoromycetes,26163,17401,66.51,2540,9.71,6222,23.78,76.22,"Brigham Young University, Herbarium of Non-Vascular Cryptogams",14.37
+class,Trematoda,25345,13404,52.89,4309,17.0,7632,30.11,69.89,University of Guelph,21.01
+class,Thecostraca,24929,20132,80.76,2840,11.39,1957,7.85,92.15,,8.23
+order,Phyllodocida,24915,8143,32.68,8234,33.05,8538,34.27,65.73,,9.71
+order,Eupercaria_incertae_sedis,24720,9335,37.76,8759,35.43,6626,26.8,73.2,"CSIRO, Australian National Fish Collection",6.51
+class,Bryopsida,24161,14146,58.55,542,2.24,9473,39.21,60.79,"Canadian Museum of Nature, Natural Heritage Collection",13.31
+class,Branchiopoda,24083,13400,55.64,4539,18.85,6144,25.51,74.49,Centre for Biodiversity Genomics,21.55
+order,Poduromorpha,23596,1507,6.39,7059,29.92,15030,63.7,36.3,Centre for Biodiversity Genomics,60.21
+order,Gentianales,23173,11045,47.66,4114,17.75,8014,34.58,65.42,Area de Conservacion Guanacaste,4.93
+order,Ericales,23014,10604,46.08,5997,26.06,6413,27.87,72.13,Forestry and Forest Products Research Institute,7.96
+order,Ixodida,21525,14459,67.17,4185,19.44,2881,13.38,86.62,,10.3
+class,Saccharomycetes,21111,12735,60.32,981,4.65,7395,35.03,64.97,Westerdijk Fungal Biodiversity Institute,18.8
+order,Characiformes,21067,9344,44.35,5228,24.82,6495,30.83,69.17,"Universidade Estadual Paulista, Lab de Biologia e Genetica de Peixes",10.86
+order,Pleosporales,21036,19605,93.2,277,1.32,1154,5.49,94.51,"Universitat Rovira i Virgili, Facultat de Medicina i Ciencies de la Sa",3.61
+order,Saccharomycetales,20842,12474,59.85,981,4.71,7387,35.44,64.56,Westerdijk Fungal Biodiversity Institute,19.04
+order,Calanoida,20338,12624,62.07,1185,5.83,6529,32.1,67.9,Centre for Biodiversity Genomics,16.38
+order,Balanomorpha,19176,16083,83.87,1556,8.11,1537,8.02,91.98,,4.74
+order,Eurotiales,19135,16940,88.53,711,3.72,1484,7.76,92.24,"University of Athens, Hellenic Collection of Pathogenic Fungi",2.82
+phylum,Chlorophyta,18520,11741,63.4,3891,21.01,2888,15.59,84.41,"Ghent University, Herbarium",8.58
+order,Unionida,18448,16632,90.16,1115,6.04,701,3.8,96.2,,4.44
+class,Ophiuroidea,17970,6245,34.75,4390,24.43,7335,40.82,59.18,British Antarctic Survey,25.87
+class,Cestoda,17538,14912,85.03,2445,13.94,181,1.03,98.97,,13.55
+order,Artiodactyla,17329,14815,85.49,1360,7.85,1154,6.66,93.34,,5.23
+phylum,Rotifera,17011,13205,77.63,1578,9.28,2228,13.1,86.9,,5.87
+order,Acanthuriformes,16902,9554,56.53,4561,26.98,2787,16.49,83.51,"Smithsonian Institution, National Museum of Natural History",4.37
+class,Anthozoa,16584,10650,64.22,2174,13.11,3760,22.67,77.33,,11.26
+order,Sapindales,15876,6563,41.34,3931,24.76,5382,33.9,66.1,Forestry and Forest Products Research Institute,9.83
+phylum,Porifera,15855,8902,56.15,2828,17.84,4125,26.02,73.98,,17.55
+class,Cephalopoda,15723,10201,64.88,2787,17.73,2735,17.39,82.61,,6.57
+class,Eurotatoria,15370,12714,82.72,569,3.7,2087,13.58,86.42,South Australian Museum,4.37
+order,Mytilida,15272,11581,75.83,2203,14.43,1488,9.74,90.26,,8.31
+order,Lecanorales,15259,9776,64.07,1765,11.57,3718,24.37,75.63,"Brigham Young University, Herbarium of Non-Vascular Cryptogams",14.97
+class,Asteroidea,15167,6738,44.43,1823,12.02,6606,43.56,56.44,Universite Libre de Bruxelles,19.17
+order,Opiliones,15096,4337,28.73,3205,21.23,7554,50.04,49.96,Centre for Biodiversity Genomics,49.42
+class,Leotiomycetes,14672,13475,91.84,673,4.59,524,3.57,96.43,"California State University, East Bay",3.51
+order,Plagiorchiida,14669,8642,58.91,1979,13.49,4048,27.6,72.4,University of Guelph,24.39
+order,Scombriformes,14033,8642,61.58,2826,20.14,2565,18.28,81.72,"El Colegio de la Frontera Sur, Unidad Chetumal",4.4
+class,Demospongiae,13421,8198,61.08,2384,17.76,2839,21.15,78.85,,17.52
+order,Russulales,12851,9142,71.14,1801,14.01,1908,14.85,85.15,Cercle des Mycologues de Montreal Fungarium,6.18
+order,Brassicales,12824,6096,47.54,2983,23.26,3745,29.2,70.8,Herbarium of South China Botanical Garden,5.4
+phylum,Marchantiophyta,12805,7706,60.18,340,2.66,4759,37.17,62.83,Royal Botanic Garden Edinburgh,16.2
+class,Hydrozoa,12684,5597,44.13,2133,16.82,4954,39.06,60.94,,13.89
+class,Diplopoda,12484,4177,33.46,1808,14.48,6499,52.06,47.94,Centre for Biodiversity Genomics,27.15
+order,Venerida,12360,7811,63.2,2024,16.38,2525,20.43,79.57,,9.72
+order,Carangiformes,12191,5882,48.25,3601,29.54,2708,22.21,77.79,Universiti Malaysia Terengganu,6.93
+class,Jungermanniopsida,12044,7228,60.01,331,2.75,4485,37.24,62.76,Royal Botanic Garden Edinburgh,16.9
+order,Clupeiformes,11907,7779,65.33,2180,18.31,1948,16.36,83.64,"El Colegio de la Frontera Sur, Unidad Chetumal",3.67
+order,Gigartinales,11732,3118,26.58,7046,60.06,1568,13.37,86.63,"University of New Brunswick, Fredericton",53.44
+order,Cyclophyllidea,11515,10536,91.5,906,7.87,73,0.63,99.37,,7.78
+order,Malvales,11356,4007,35.29,2674,23.55,4675,41.17,58.83,"Universiti Brunei Darussalam, Herbarium",9.32
+order,Myrtales,11209,5489,48.97,2274,20.29,3446,30.74,69.26,"Cibinong Science Center, Herbarium Bogoriense",4.93
+order,Cichliformes,11168,6442,57.68,1859,16.65,2867,25.67,74.33,"Instituto Politecnico Nacional, Escuela Nacional de Ciencias Biologica",3.39
+order,Terebellida,10809,2983,27.6,3083,28.52,4743,43.88,56.12,"Senckenberg am Meer Wilhelmshaven, Department German Centre for Marine",8.36
+order,Ceramiales,10699,2354,22.0,6084,56.87,2261,21.13,78.87,"University of New Brunswick, Fredericton",53.9
+order,Carcharhiniformes,10696,6269,58.61,2504,23.41,1923,17.98,82.02,Florida State University,7.8
+order,Carnivora,10623,8230,77.47,766,7.21,1627,15.32,84.68,Zoological Survey of India,5.18
+order,Hypnales,10570,6994,66.17,81,0.77,3495,33.07,66.93,"Canadian Museum of Nature, Natural Heritage Collection",14.16
+order,Apiales,10565,6317,59.79,1879,17.79,2369,22.42,77.58,Forestry and Forest Products Research Institute,3.78
+order,Solanales,10542,5415,51.37,2495,23.67,2632,24.97,75.03,Vale Institute of Technology,10.8
+class,Echinoidea,10360,6808,65.71,1536,14.83,2016,19.46,80.54,No Voucher Tissue,5.12
+order,Ranunculales,10344,5154,49.83,2230,21.56,2960,28.62,71.38,Tromso University Museum,4.66
+class,Ascidiacea,10306,6508,63.15,1031,10.0,2767,26.85,73.15,,8.13
+phylum,Pseudomonadota,10063,4251,42.24,3630,36.07,2182,21.68,78.32,Research Collection of M. Alex Smith,23.17
+class,Polypodiopsida,10058,6775,67.36,1293,12.86,1990,19.79,80.21,"Smithsonian Institution, National Museum of Natural History",3.47
+phylum,Actinomycetota,9895,633,6.4,0,0.0,9262,93.6,6.4,No Voucher Tissue,93.38
+order,Ovalentaria_incertae_sedis,9892,4053,40.97,3482,35.2,2357,23.83,76.17,University College Dublin,6.49
+class,Actinomycetes,9889,629,6.36,0,0.0,9260,93.64,6.36,No Voucher Tissue,93.42
+phylum,Nemertea,9857,4453,45.18,4090,41.49,1314,13.33,86.67,,11.79
+order,Anomopoda,9837,3427,34.84,2323,23.61,4087,41.55,58.45,Centre for Biodiversity Genomics,35.56
+class,Ulvophyceae,9772,3555,36.38,3667,37.53,2550,26.09,73.91,"Ghent University, Herbarium",16.12
+order,Trochida,9718,6546,67.36,1562,16.07,1610,16.57,83.43,Museum national d'Histoire naturelle,9.21
+order,Diplostomida,9650,4329,44.86,1822,18.88,3499,36.26,63.74,University of Guelph,17.84
+phylum,Ochrophyta,9602,3559,37.07,4028,41.95,2015,20.99,79.01,"University of New Brunswick, Fredericton",45.0
+order,Tubificida,9520,2873,30.18,5544,58.24,1103,11.59,88.41,University of Gothenburg,38.99
+order,Polyporales,9481,7851,82.81,754,7.95,876,9.24,90.76,"California State University, East Bay",5.85
+order,Cyprinodontiformes,9377,5983,63.81,1764,18.81,1630,17.38,82.62,"El Colegio de la Frontera Sur, Unidad Chetumal",7.47
+order,Enchytraeida,9360,1541,16.46,6820,72.86,999,10.67,89.33,University of Gothenburg,40.6
+order,Architaenioglossa,9267,6279,67.76,2576,27.8,412,4.45,95.55,,13.04
+order,Helotiales,9140,8415,92.07,446,4.88,279,3.05,96.95,"California State University, East Bay",4.58
+class,Pinopsida,8859,5947,67.13,1682,18.99,1230,13.88,86.12,"Universidad Nacional Autonoma de Mexico, Instituto de Biologia",10.02
+order,Ploima,8793,7489,85.17,540,6.14,764,8.69,91.31,"El Colegio de la Frontera Sur, Unidad Chetumal",6.1
+phylum,Oomycota,8759,4592,52.43,2120,24.2,2047,23.37,76.63,"Agriculture and Agri-Food Canada, Canadian Collection of Fungal Cultur",14.7
+order,Pleuronectiformes,8719,4139,47.47,2396,27.48,2184,25.05,74.95,"CSIRO, Australian National Fish Collection",7.39
+order,Cantharellales,8716,8342,95.71,105,1.2,269,3.09,96.91,"University of Oslo, Natural History Museum",1.46
+class,Phaeophyceae,8714,2730,31.33,4015,46.08,1969,22.6,77.4,"University of New Brunswick, Fredericton",49.5
+class,Peronosporea,8703,4569,52.5,2120,24.36,2014,23.14,76.86,"Agriculture and Agri-Food Canada, Canadian Collection of Fungal Cultur",14.8
+order,Gadiformes,8698,3511,40.37,2419,27.81,2768,31.82,68.18,"CSIRO, Australian National Fish Collection",10.45
+class,Ostracoda,8654,4672,53.99,1313,15.17,2669,30.84,69.16,Centre for Biodiversity Genomics,23.8
+class,Tremellomycetes,8629,5191,60.16,461,5.34,2977,34.5,65.5,Westerdijk Fungal Biodiversity Institute,17.59
+order,Scleractinia,8573,6982,81.44,820,9.56,771,8.99,91.01,,8.48
+order,Anguilliformes,8519,4128,48.46,2258,26.51,2133,25.04,74.96,"CSIRO, Australian National Fish Collection",9.83
+class,Enoplea,8286,2940,35.48,3907,47.15,1439,17.37,82.63,,46.73
+class,Pezizomycetes,8192,6803,83.04,744,9.08,645,7.87,92.13,"California State University, East Bay",8.35
+order,Pseudoscorpiones,8182,3010,36.79,1965,24.02,3207,39.2,60.8,Centre for Biodiversity Genomics,21.43
+order,Peronosporales,8157,4479,54.91,1920,23.54,1758,21.55,78.45,"Agriculture and Agri-Food Canada, Canadian Collection of Fungal Cultur",15.68
+order,Pezizales,8089,6704,82.88,741,9.16,644,7.96,92.04,"California State University, East Bay",8.42
+order,Mantodea,7990,1656,20.73,758,9.49,5576,69.79,30.21,Centre for Biodiversity Genomics,35.58
+order,Doridida,7982,5106,63.97,637,7.98,2239,28.05,71.95,Chiba University,6.25
+order,Caudata,7938,5697,71.77,1025,12.91,1216,15.32,84.68,,5.73
+order,Saxifragales,7710,3644,47.26,2195,28.47,1871,24.27,75.73,"Universidad Nacional Autonoma de Mexico, Instituto de Biologia",7.09
+phylum,Apicomplexa,7682,7428,96.69,0,0.0,254,3.31,96.69,Universidad Nacional de Colombia,3.11
+order,Tetraodontiformes,7671,4064,52.98,1804,23.52,1803,23.5,76.5,"CSIRO, Australian National Fish Collection",6.92
+order,Ostreida,7652,5920,77.37,966,12.62,766,10.01,89.99,,12.45
+class,Chilopoda,7648,2675,34.98,1394,18.23,3579,46.8,53.2,Centre for Biodiversity Genomics,29.05
+order,Alismatales,7574,4143,54.7,1211,15.99,2220,29.31,70.69,Royal Botanic Garden Edinburgh,6.18
+order,Botryosphaeriales,7507,7407,98.67,22,0.29,78,1.04,98.96,Queen Elizabeth II Medical Centre,0.43
+order,Xylariales,7501,7203,96.03,102,1.36,196,2.61,97.39,"California State University, East Bay",1.12
+phylum,Bacillariophyta,7470,2242,30.01,4571,61.19,657,8.8,91.2,"Ghent University, Protistology and Aquatic Ecology",30.86
+order,Polypodiales,7447,5126,68.83,915,12.29,1406,18.88,81.12,"Smithsonian Institution, National Museum of Natural History",3.65
+order,Sabellida,7407,4031,54.42,1363,18.4,2013,27.18,72.82,,14.85
+order,Cardiida,7339,4873,66.4,1402,19.1,1064,14.5,85.5,,13.58
+phylum,Mucoromycota,7276,6837,93.97,83,1.14,356,4.89,95.11,"Institut Pasteur, Paris",1.4
+order,Archaeognatha,7236,886,12.24,164,2.27,6186,85.49,14.51,Centre for Biodiversity Genomics,85.5
+order,Salmoniformes,7233,3804,52.59,2485,34.36,944,13.05,86.95,Oregon State University,14.31
+order,Boletales,7137,5650,79.16,692,9.7,795,11.14,88.86,"California State University, East Bay",5.16
+class,Pucciniomycetes,7054,5680,80.52,463,6.56,911,12.91,87.09,Research Collection of Richard C. Hamelin,10.63
+class,Octocorallia,6977,3522,50.48,606,8.69,2849,40.83,59.17,Queensland Museum,23.12
+order,Scorpiones,6944,4956,71.37,1016,14.63,972,14.0,86.0,,11.48
+order,Pucciniales,6924,5554,80.21,463,6.69,907,13.1,86.9,Research Collection of Richard C. Hamelin,10.83
+phylum,Bryozoa,6853,1973,28.79,2052,29.94,2828,41.27,58.73,,14.48
+class,Holothuroidea,6834,4126,60.37,924,13.52,1784,26.1,73.9,University of Florida,5.25
+class,Scyphozoa,6753,4351,64.43,491,7.27,1911,28.3,71.7,Israel Oceanographic and Limnological Research,16.1
+order,Blenniiformes,6730,2483,36.89,2336,34.71,1911,28.4,71.6,Research Collection of Benjamin Victor,14.64
+order,Valvatida,6662,4317,64.8,684,10.27,1661,24.93,75.07,Universite Libre de Bruxelles,8.93
+order,Podocopida,6641,4006,60.32,1007,15.16,1628,24.51,75.49,Centre for Biodiversity Genomics,22.96
+order,Cyclopoida,6611,2044,30.92,1297,19.62,3270,49.46,50.54,Centre for Biodiversity Genomics,29.44
+order,Fagales,6525,2965,45.44,2194,33.62,1366,20.93,79.07,Forestry and Forest Products Research Institute,18.87
+order,Nudibranchia,6450,3789,58.74,607,9.41,2054,31.84,68.16,"University Museum of Bergen, Natural History Collections",7.13
+phylum,Tardigrada,6406,2606,40.68,2537,39.6,1263,19.72,80.28,,38.32
+class,Alphaproteobacteria,6383,1222,19.14,3629,56.85,1532,24.0,76.0,Research Collection of M. Alex Smith,36.53
+order,Diaporthales,6292,6263,99.54,7,0.11,22,0.35,99.65,"University of Oslo, Natural History Museum",0.24
+order,Anostraca,6264,5382,85.92,388,6.19,494,7.89,92.11,Centre for Biodiversity Genomics,7.12
+order,Dermaptera,6228,747,11.99,871,13.99,4610,74.02,25.98,Centre for Biodiversity Genomics,69.75
+order,Malacalcyonacea,6043,3497,57.87,583,9.65,1963,32.48,67.52,Queensland Museum,12.91
+order,Anthoathecata,6030,3315,54.98,960,15.92,1755,29.1,70.9,,13.85
+order,Amphilepidida,5968,2470,41.39,1397,23.41,2101,35.2,64.8,British Antarctic Survey,12.22
+order,Myliobatiformes,5946,3864,64.98,854,14.36,1228,20.65,79.35,"CSIRO, Australian National Fish Collection",8.49
+order,Octopoda,5940,3336,56.16,1285,21.63,1319,22.21,77.79,,7.93
+order,Myctophiformes,5898,2024,34.32,1618,27.43,2256,38.25,61.75,Nova Southeastern University Oceanographic Center,11.63
+class,Polyplacophora,5703,3812,66.84,715,12.54,1176,20.62,79.38,,6.98
+order,Stolidobranchia,5686,3922,68.98,657,11.55,1107,19.47,80.53,,9.16
+order,Cycloneritida,5682,4248,74.76,912,16.05,522,9.19,90.81,Universiti Malaysia Sabah,11.7
+order,Rajiformes,5612,2900,51.67,1559,27.78,1153,20.55,79.45,"University of Bologna, Genetics for Environmental and Fishery Resource",8.71
+order,Anabantiformes,5598,3502,62.56,1448,25.87,648,11.58,88.42,"Indonesian Institute of Sciences, Research Centre for Biology",9.81
+class,Gymnolaemata,5516,1894,34.34,1948,35.32,1674,30.35,69.65,,16.37
+order,Tremellales,5509,2977,54.04,406,7.37,2126,38.59,61.41,Sydney Medical School,19.17
+order,Centrarchiformes,5424,2976,54.87,1134,20.91,1314,24.23,75.77,Royal Ontario Museum,4.44
+class,Crinoidea,5402,2065,38.23,3038,56.24,299,5.53,94.47,Museum national d'Histoire naturelle,20.21
+class,Bacillariophyceae,5364,1495,27.87,3308,61.67,561,10.46,89.54,"Ghent University, Protistology and Aquatic Ecology",41.93
+order,Onygenales,5335,3903,73.16,367,6.88,1065,19.96,80.04,"Scientific Institute of Public Health, Brussels",8.77
+order,Camarodonta,5298,3961,74.76,565,10.66,772,14.57,85.43,No Voucher Tissue,6.06
+order,Cheilostomatida,5224,1798,34.42,1916,36.68,1510,28.91,71.09,,16.86
+order,Spionida,5219,1387,26.58,1889,36.19,1943,37.23,62.77,,25.64
+order,Laurales,5214,2250,43.15,1221,23.42,1743,33.43,66.57,Herbarium of South China Botanical Garden,10.34
+order,Chitonida,5199,3647,70.15,622,11.96,930,17.89,82.11,,6.21
+order,Lepetellida,5156,3401,65.96,816,15.83,939,18.21,81.79,,9.48
+order,Corallinales,5153,1465,28.43,2772,53.79,916,17.78,82.22,"University of New Brunswick, Fredericton",35.55
+order,Mycosphaerellales,5133,5080,98.97,3,0.06,50,0.97,99.03,Tromso University Museum,0.66
+order,Comatulida,5122,2016,39.36,2869,56.01,237,4.63,95.37,Museum national d'Histoire naturelle,20.77
+order,Zingiberales,5092,3942,77.42,305,5.99,845,16.59,83.41,"University of Calicut, Dept. of Botany",6.25
+order,Magnoliales,5075,2283,44.99,693,13.66,2099,41.36,58.64,"Cibinong Science Center, Herbarium Bogoriense",13.62
+class,Platyhelminthes_incertae_sedis,5074,2191,43.18,836,16.48,2047,40.34,59.66,University of Guelph,34.41
+order,Tricladida,5071,2188,43.15,836,16.49,2047,40.37,59.63,University of Guelph,34.43
+order,Boraginales,5054,2173,43.0,823,16.28,2058,40.72,59.28,Herbarium of South China Botanical Garden,6.87
+order,Eulipotyphla,5006,2386,47.66,1405,28.07,1215,24.27,75.73,Royal Ontario Museum,17.84
+class,Trebouxiophyceae,4988,4750,95.23,193,3.87,45,0.9,99.1,University of Waikato,1.82
+order,Syngnathiformes,4930,3362,68.19,692,14.04,876,17.77,82.23,Institut Halieutique et des Sciences Marines,3.16
+order,Ophiacanthida,4915,2058,41.87,1213,24.68,1644,33.45,66.55,British Antarctic Survey,32.76
+order,Mugiliformes,4875,2955,60.62,1378,28.27,542,11.12,88.88,"Institut de Recherche pour le Developpement, France",7.82
+order,Ophiurida,4855,1139,23.46,1301,26.8,2415,49.74,50.26,British Antarctic Survey,40.1
+order,Eunicida,4818,1793,37.21,1395,28.95,1630,33.83,66.17,,12.66
+order,Liliales,4812,3639,75.62,552,11.47,621,12.91,87.09,"University of British Columbia, Herbarium",2.85
+order,Phasmida,4767,2547,53.43,1326,27.82,894,18.75,81.25,,23.56
+order,Thelephorales,4637,4312,92.99,145,3.13,180,3.88,96.12,"University of Oslo, Natural History Museum",2.52
+order,Harpacticoida,4636,2110,45.51,1555,33.54,971,20.94,79.06,Deutsches Zentrum fuer Marine Biodiversitaetsforschung,16.39
+order,Euphausiacea,4635,3880,83.71,268,5.78,487,10.51,89.49,,3.47
+order,Charadriiformes,4616,1533,33.21,1724,37.35,1359,29.44,70.56,Royal Ontario Museum,22.77
+order,Dipsacales,4583,2130,46.48,1262,27.54,1191,25.99,74.01,Forestry and Forest Products Research Institute,12.85
+order,Beloniformes,4581,3146,68.67,567,12.38,868,18.95,81.05,Universiti Sains Malaysia,3.84
+class,Aconoidasida,4566,4377,95.86,0,0.0,189,4.14,95.86,Universidad Nacional de Colombia,3.83
+class,Pycnogonida,4464,1698,38.04,1073,24.04,1693,37.93,62.07,British Antarctic Survey,21.24
+order,Bryopsidales,4446,1022,22.99,1523,34.26,1901,42.76,57.24,"Ghent University, Herbarium",33.36
+phylum,Glomeromycota,4399,4355,99.0,1,0.02,43,0.98,99.02,,0.98
+order,Rickettsiales,4377,122,2.79,3629,82.91,626,14.3,85.7,Research Collection of M. Alex Smith,53.28
+class,Monogenea,4359,2201,50.49,738,16.93,1420,32.58,67.42,University of Guelph,31.98
+order,Pantopoda,4333,1682,38.82,1071,24.72,1580,36.46,63.54,British Antarctic Survey,21.56
+order,Chaetothyriales,4324,2948,68.18,338,7.82,1038,24.01,75.99,CBS-KNAW Fungal Biodiversity Centre,23.31
+order,Pinales,4309,2350,54.54,1265,29.36,694,16.11,83.89,"Universidad Nacional Autonoma de Mexico, Instituto de Biologia",20.24
+order,Siphonaptera,4233,2294,54.19,747,17.65,1192,28.16,71.84,"Smithsonian Institution, National Museum of Natural History",18.21
+phylum,Acanthocephala,4090,3012,73.64,773,18.9,305,7.46,92.54,,15.6
+class,Hoplonemertea,4076,2486,60.99,1069,26.23,521,12.78,87.22,"Smithsonian Institution, National Museum of Natural History",11.97
+order,Testudines,4020,3078,76.57,237,5.9,705,17.54,82.46,American Museum of Natural History,6.09
+order,Leptothecata,3984,1417,35.57,626,15.71,1941,48.72,51.28,"University Museum of Bergen, Natural History Collections",18.32
+order,Ulvales,3983,1808,45.39,1801,45.22,374,9.39,90.61,"University of New Brunswick, Fredericton",24.6
+order,Mecoptera,3923,1043,26.59,1273,32.45,1607,40.96,59.04,Northwest A&F University,35.28
+order,Monostilifera,3912,2434,62.22,996,25.46,482,12.32,87.68,"Smithsonian Institution, National Museum of Natural History",11.2
+class,Glomeromycetes,3884,3883,99.97,1,0.03,0,0.0,100.0,"California State University, East Bay",0.03
+class,Bangiophyceae,3879,1860,47.95,1634,42.12,385,9.93,90.07,"University of New Brunswick, Fredericton",37.79
+order,Bangiales,3874,1856,47.91,1633,42.15,385,9.94,90.06,"University of New Brunswick, Fredericton",37.84
+class,Eutardigrada,3829,1702,44.45,1206,31.5,921,24.05,75.95,,29.62
+order,Cucurbitales,3752,2939,78.33,328,8.74,485,12.93,87.07,Area de Conservacion Guanacaste,2.11
+order,Pteropoda,3743,2444,65.3,528,14.11,771,20.6,79.4,,9.08
+order,Aulopiformes,3743,1515,40.48,1088,29.07,1140,30.46,69.54,"CSIRO, Australian National Fish Collection",14.43
+order,Arhynchobdellida,3708,2543,68.58,561,15.13,604,16.29,83.71,Centre for Biodiversity Genomics,6.34
+class,Pilidiophora,3689,1443,39.12,1836,49.77,410,11.11,88.89,No Voucher Tissue,14.88
+order,Haemosporida,3679,3559,96.74,0,0.0,120,3.26,96.74,Universidad Nacional de Colombia,3.23
+order,Diphyllobothriidea,3641,3127,85.88,465,12.77,49,1.35,98.65,,12.72
+order,Siphonariida,3622,3328,91.88,113,3.12,181,5.0,95.0,,2.93
+order,Carangaria_incertae_sedis,3602,2171,60.27,738,20.49,693,19.24,80.76,"CSIRO, Australian National Fish Collection",4.5
+order,Myopsida,3588,3069,85.54,219,6.1,300,8.36,91.64,Instituto de Investigacions Marinas,3.46
+order,Polydesmida,3578,2238,62.55,297,8.3,1043,29.15,70.85,Centre for Biodiversity Genomics,12.02
+order,Ectocarpales,3577,1070,29.91,1782,49.82,725,20.27,79.73,"University of New Brunswick, Fredericton",53.96
+order,Forcipulatida,3506,1468,41.87,484,13.8,1554,44.32,55.68,Universite Libre de Bruxelles,27.27
+order,Squaliformes,3467,1273,36.72,1259,36.31,935,26.97,73.03,"CSIRO, Australian National Fish Collection",14.48
+order,Naviculales,3414,435,12.74,2755,80.7,224,6.56,93.44,"Ghent University, Protistology and Aquatic Ecology",62.92
+order,Microascales,3379,2166,64.1,270,7.99,943,27.91,72.09,CBS-KNAW Fungal Biodiversity Centre,11.66
+order,Heteronemertea,3370,1434,42.55,1528,45.34,408,12.11,87.89,"Smithsonian Institution, National Museum of Natural History",13.68
+order,Hymenochaetales,3350,2753,82.18,253,7.55,344,10.27,89.73,"California State University, East Bay",6.78
+order,Arecales,3349,2196,65.57,429,12.81,724,21.62,78.38,Area de Conservacion Guanacaste,7.52
+class,Palaeacanthocephala,3332,2436,73.11,606,18.19,290,8.7,91.3,,14.41
+order,Rhizostomeae,3313,2001,60.4,137,4.14,1175,35.47,64.53,Israel Oceanographic and Limnological Research,32.81
+order,Actiniaria,3260,808,24.79,784,24.05,1668,51.17,48.83,,18.9
+order,Rhynchobdellida,3245,1903,58.64,766,23.61,576,17.75,82.25,,8.07
+order,Scleralcyonacea,3240,2127,65.65,381,11.76,732,22.59,77.41,,10.43
+order,Piperales,3232,1753,54.24,400,12.38,1079,33.38,66.62,"Universidad Nacional Mayor de San Marcos, Museo de Historia Natural",19.65
+order,Oegopsida,3223,1914,59.39,912,28.3,397,12.32,87.68,"National Institute of Water and Atmospheric Research, Wellington",8.69
+order,Galliformes,3172,2467,77.77,526,16.58,179,5.64,94.36,Canadian Wildlife Service,5.01
+order,Kitasatosporales,3157,39,1.24,0,0.0,3118,98.76,1.24,No Voucher Tissue,98.7
+order,Semaeostomeae,3123,2199,70.41,262,8.39,662,21.2,78.8,Centre for Biodiversity Genomics,12.46
+order,Pottiales,3121,1749,56.04,92,2.95,1280,41.01,58.99,Naturalis Biodiversity Center,15.41
+class,Conoidasida,3109,3045,97.94,0,0.0,64,2.06,97.94,Universidad Nacional de Colombia,2.06
+order,Haplotaxida,3105,102,3.29,63,2.03,2940,94.69,5.31,"Universite Montpellier, CEFE Lab",67.34
+order,Eucoccidiorida,3103,3039,97.94,0,0.0,64,2.06,97.94,Universidad Nacional de Colombia,2.06
+order,Anseriformes,3092,1114,36.03,852,27.55,1126,36.42,63.58,Canadian Wildlife Service,35.64
+order,Stomiiformes,3067,1019,33.22,994,32.41,1054,34.37,65.63,"CSIRO, Australian National Fish Collection",12.0
+order,Megaloptera,3056,1202,39.33,562,18.39,1292,42.28,57.72,China Agricultural University,19.83
+order,Glomerellalles,3011,2964,98.44,7,0.23,40,1.33,98.67,"National Institutes of Health, United States",0.66
+order,Perissodactyla,2998,2879,96.03,91,3.04,28,0.93,99.07,,2.77
+order,Philodinida,2952,2890,97.9,4,0.14,58,1.96,98.04,Centre for Biodiversity Genomics,1.93
+order,Schizomida,2949,2602,88.23,336,11.39,11,0.37,99.63,,11.39
+order,Psittaciformes,2930,2221,75.8,373,12.73,336,11.47,88.53,"Smithsonian Institution, National Museum of Natural History",4.2
+order,Atheriniformes,2924,1112,38.03,822,28.11,990,33.86,66.14,"Institut de Recherche pour le Developpement, Occitanie",9.71
+order,Sordariales,2908,2818,96.91,14,0.48,76,2.61,97.39,Gujarat Biodiversity Gene Bank,0.79
+class,Myxozoa,2900,194,6.69,2695,92.93,11,0.38,99.62,,92.93
+order,Mulliformes,2897,1150,39.7,990,34.17,757,26.13,73.87,"CSIRO, Australian National Fish Collection",9.15
+order,Glomerales,2890,2889,99.97,1,0.03,0,0.0,100.0,"California State University, East Bay",0.03
+order,Peltigerales,2884,2416,83.77,299,10.37,169,5.86,94.14,"University of Oslo, Natural History Museum",9.26
+order,Mysida,2869,1249,43.53,389,13.56,1231,42.91,57.09,Institut des Sciences de la Mer de Rimouski,14.85
+class,Chlorophyceae,2847,2790,98.0,26,0.91,31,1.09,98.91,Karunya Institute of Technology and Sciences,0.63
+class,Microbotryomycetes,2831,1820,64.29,24,0.85,987,34.86,65.14,Westerdijk Fungal Biodiversity Institute,23.56
+order,Cornales,2770,1005,36.28,1142,41.23,623,22.49,77.51,Forestry and Forest Products Research Institute,31.34
+order,Metzgeriales,2768,610,22.04,45,1.63,2113,76.34,23.66,Royal Botanic Garden Edinburgh,40.35
+order,Celastrales,2755,1276,46.32,816,29.62,663,24.07,75.93,Forestry and Forest Products Research Institute,13.14
+order,Systellommatophora,2730,2537,92.93,106,3.88,87,3.19,96.81,,2.45
+order,Julida,2703,67,2.48,856,31.67,1780,65.85,34.15,Centre for Biodiversity Genomics,32.93
+order,Procellariiformes,2680,1405,52.43,1111,41.46,164,6.12,93.88,"Environment Canada, National Wildlife Research Centre, Specimen Bank",8.81
+phylum,Ciliophora,2668,2191,82.12,246,9.22,231,8.66,91.34,Research Collection of Eleni Gentekaki,3.75
+order,Haplosclerida,2592,1893,73.03,362,13.97,337,13.0,87.0,,13.85
+order,Bryales,2538,1121,44.17,15,0.59,1402,55.24,44.76,"Canadian Museum of Nature, Natural Heritage Collection",18.83
+order,Cephalaspidea,2535,1246,49.15,459,18.11,830,32.74,67.26,,10.41
+class,Hexacorallia,2529,2042,80.74,209,8.26,278,10.99,89.01,,8.07
+order,Cupressales,2521,1838,72.91,371,14.72,312,12.38,87.62,Forestry and Forest Products Research Institute,9.2
+order,Myida,2511,1674,66.67,487,19.39,350,13.94,86.06,,10.04
+order,Aplousobranchia,2501,1434,57.34,189,7.56,878,35.11,64.89,,6.8
+phylum,Onychophora,2494,2104,84.36,381,15.28,9,0.36,99.64,,15.28
+class,Udeonychophora,2492,2103,84.39,381,15.29,8,0.32,99.68,,15.29
+order,Euonychophora,2492,2103,84.39,381,15.29,8,0.32,99.68,,15.29
+order,Zoantharia,2481,2042,82.31,209,8.42,230,9.27,90.73,,8.22
+order,Sebacinales,2463,2427,98.54,13,0.53,23,0.93,99.07,"Universidad Nacional Autonoma de Mexico, Instituto de Biologia",0.41
+order,Siphonostomatoida,2461,1951,79.28,288,11.7,222,9.02,90.98,Centre for Biodiversity Genomics,9.43
+order,Erysiphales,2450,2427,99.06,18,0.73,5,0.2,99.8,"California State University, East Bay",0.73
+order,Lithobiomorpha,2438,443,18.17,752,30.84,1243,50.98,49.02,Centre for Biodiversity Genomics,29.12
+order,Rhodymeniales,2429,247,10.17,1669,68.71,513,21.12,78.88,"University of New Brunswick, Fredericton",69.08
+order,Ophiostomatales,2375,2213,93.18,23,0.97,139,5.85,94.15,Norwegian Institute of Bioeconomy Research,3.62
+order,Holothuriida,2359,1799,76.26,177,7.5,383,16.24,83.76,University of Florida,7.67
+order,Scolopendromorpha,2348,1649,70.23,316,13.46,383,16.31,83.69,,6.98
+order,Osteoglossiformes,2308,1405,60.88,446,19.32,457,19.8,80.2,Royal Museum for Central Africa,11.66
+order,Proteales,2301,1439,62.54,418,18.17,444,19.3,80.7,University of Johannesburg,5.39
+class,Mucoromycetes,2293,1934,84.34,80,3.49,279,12.17,87.83,"Institut Pasteur, Paris",4.45
+order,Mucorales,2293,1934,84.34,80,3.49,279,12.17,87.83,"Institut Pasteur, Paris",4.45
+order,Lophoziales,2292,1078,47.03,24,1.05,1190,51.92,48.08,"NTNU University Museum, Department of Natural History",25.52
+order,Gracilariales,2228,1621,72.76,411,18.45,196,8.8,91.2,"University of New Brunswick, Fredericton",17.06
+order,Ellobiida,2220,1058,47.66,225,10.14,937,42.21,57.79,"Institut fuer Oekologie, Evolution und Diversitaet, Frankfurt",42.34
+order,Lophiiformes,2195,833,37.95,502,22.87,860,39.18,60.82,"CSIRO, Australian National Fish Collection",14.12
+order,Hapalidiales,2184,105,4.81,1543,70.65,536,24.54,75.46,"University of New Brunswick, Fredericton",50.87
+order,Paxillosida,2172,363,16.71,443,20.4,1366,62.89,37.11,Universite Libre de Bruxelles,16.07
+order,Enoplida,2171,1082,49.84,1033,47.58,56,2.58,97.42,,46.8
+order,Microthamniales,2121,1948,91.84,171,8.06,2,0.09,99.91,University of Waikato,4.29
+order,Pollicipedomorpha,2121,1988,93.73,43,2.03,90,4.24,95.76,"Smithsonian Institution National Museum of Natural History, Department",2.73
+order,Stomatopoda,2110,1651,78.25,134,6.35,325,15.4,84.6,,5.26
+order,Acropomatiformes,2101,845,40.22,560,26.65,696,33.13,66.87,"CSIRO, Australian National Fish Collection",14.47
+class,Gammaproteobacteria,2099,1824,86.9,1,0.05,274,13.05,86.95,Agri Biochem Research Lab,5.43
+class,Ascomycota_class_incertae_sedis,2078,1789,86.09,70,3.37,219,10.54,89.46,"Agriculture and Agri-Food Canada, Canadian Collection of Fungal Cultur",2.89
+order,Teloschistales,2073,1652,79.69,59,2.85,362,17.46,82.54,"Brigham Young University, Herbarium of Non-Vascular Cryptogams",13.8
+order,Ascomycota_order_incertae_sedis,2067,1789,86.55,70,3.39,208,10.06,89.94,"Agriculture and Agri-Food Canada, Canadian Collection of Fungal Cultur",2.9
+class,Oligohymenophorea,2056,1668,81.13,233,11.33,155,7.54,92.46,Research Collection of Eleni Gentekaki,4.86
+order,Mycobacteriales,2037,467,22.93,0,0.0,1570,77.07,22.93,No Voucher Tissue,77.07
+order,Spinicaudata,2025,1969,97.23,24,1.19,32,1.58,98.42,Centre for Biodiversity Genomics,2.42
+order,Santalales,2024,1014,50.1,419,20.7,591,29.2,70.8,Universite Libre de Bruxelles,5.14
+order,Synbranchiformes,2011,1536,76.38,214,10.64,261,12.98,87.02,"Indonesian Institute of Sciences, Research Centre for Biology",5.37
+order,Bivalvulida,2011,42,2.09,1968,97.86,1,0.05,99.95,,97.86
+order,Dorylaimida,1983,527,26.58,1166,58.8,290,14.62,85.38,,57.99
+phylum,Chaetognatha,1980,1386,70.0,282,14.24,312,15.76,84.24,,11.62
+order,Arcida,1974,1308,66.26,226,11.45,440,22.29,77.71,,9.42
+order,Parachaela,1964,1303,66.34,71,3.62,590,30.04,69.96,"NTNU University Museum, Department of Natural History",13.7
+order,Dicranales,1938,1006,51.91,173,8.93,759,39.16,60.84,Naturalis Biodiversity Center,14.91
+order,Lagomorpha,1924,1323,68.76,409,21.26,192,9.98,90.02,Centro de Investigaciones Biologicas del Noroeste S. C.,11.59
+order,Dendrochirotida,1919,797,41.53,356,18.55,766,39.92,60.08,Italian National Antarctic Museum,7.24
+order,Lepidoziales,1915,1387,72.43,198,10.34,330,17.23,82.77,Royal Botanic Garden Edinburgh,16.03
+phylum,Charophyta,1913,1476,77.16,97,5.07,340,17.77,82.23,"University of Oslo, Natural History Museum",7.37
+class,Sagittoidea,1911,1365,71.43,282,14.76,264,13.81,86.19,,12.04
+order,Halymeniales,1905,647,33.96,830,43.57,428,22.47,77.53,"University of New Brunswick, Fredericton",44.99
+order,Sporidiobolales,1903,1255,65.95,20,1.05,628,33.0,67.0,Westerdijk Fungal Biodiversity Institute,25.07
+order,Grimmiales,1900,1047,55.11,15,0.79,838,44.11,55.89,"Canadian Museum of Nature, Natural Heritage Collection",13.79
+order,Gelidiales,1880,1296,68.94,185,9.84,399,21.22,78.78,"University of New Brunswick, Fredericton",19.52
+order,Micrococcales,1878,53,2.82,0,0.0,1825,97.18,2.82,No Voucher Tissue,96.17
+order,Lejeuneales,1870,1821,97.38,1,0.05,48,2.57,97.43,Royal Botanic Garden Edinburgh,1.23
+order,Piciformes,1867,763,40.87,665,35.62,439,23.51,76.49,"Smithsonian Institution, National Museum of Natural History",10.98
+order,Apodiformes,1852,364,19.65,534,28.83,954,51.51,48.49,Smithsonian Tropical Research Institute,12.37
+order,Sepiida,1837,1304,70.99,292,15.9,241,13.12,86.88,,7.08
+order,Polymorphida,1834,1328,72.41,227,12.38,279,15.21,84.79,,12.38
+order,Geraniales,1815,786,43.31,319,17.58,710,39.12,60.88,Herbarium of South China Botanical Garden,7.49
+order,Gymnotiformes,1784,1308,73.32,242,13.57,234,13.12,86.88,"Universidade Estadual Paulista, Lab de Biologia e Genetica de Peixes",5.49
+order,Oxalidales,1780,805,45.22,339,19.04,636,35.73,64.27,"Cibinong Science Center, Herbarium Bogoriense",10.06
+order,Poecilosclerida,1766,777,44.0,336,19.03,653,36.98,63.02,,18.74
+order,Columbiformes,1742,1044,59.93,374,21.47,324,18.6,81.4,"Smithsonian Institution, National Museum of Natural History",7.06
+order,Dioscoreales,1740,1362,78.28,135,7.76,243,13.97,86.03,University of Johannesburg,3.79
+order,Phlebobranchia,1733,1142,65.9,169,9.75,422,24.35,75.65,,8.48
+class,Heterotardigrada,1730,850,49.13,709,40.98,171,9.88,90.12,,40.4
+order,Zygentoma,1717,196,11.42,754,43.91,767,44.67,55.33,"Australian Museum, Sydney",39.37
+order,Ophidiiformes,1704,381,22.36,530,31.1,793,46.54,53.46,"CSIRO, Australian National Fish Collection",20.36
+order,Caliciales,1703,900,52.85,118,6.93,685,40.22,59.78,"Brigham Young University, Herbarium of Non-Vascular Cryptogams",24.54
+class,Mediophyceae,1698,505,29.74,1114,65.61,79,4.65,95.35,"University of New Brunswick, Fredericton",52.71
+order,Strepsiptera,1683,520,30.9,155,9.21,1008,59.89,40.11,Centre for Biodiversity Genomics,40.76
+order,Accipitriformes,1681,784,46.64,548,32.6,349,20.76,79.24,"Smithsonian Institution, National Museum of Natural History",6.01
+order,Adapedonta,1673,952,56.9,373,22.3,348,20.8,79.2,Centre for Biodiversity Genomics,15.54
+order,Dothideales,1661,1533,92.29,31,1.87,97,5.84,94.16,"University of Athens, Hellenic Collection of Pathogenic Fungi",3.37
+order,Echiniscoidea,1656,848,51.21,693,41.85,115,6.94,93.06,,41.3
+order,Sphaeriida,1646,306,18.59,73,4.43,1267,76.97,23.03,University of Guelph,38.27
+order,Polychaeta_incertae_sedis,1642,399,24.3,320,19.49,923,56.21,43.79,Institut Francais de Recherche Pour l'Exploitation de la Mer (IFREMER),11.51
+order,Holocentriformes,1619,487,30.08,682,42.12,450,27.79,72.21,"Smithsonian Institution, National Museum of Natural History",10.5
+order,Laminariales,1614,250,15.49,1131,70.07,233,14.44,85.56,"University of New Brunswick, Fredericton",68.15
+order,Tetractinellida,1608,1113,69.22,241,14.99,254,15.8,84.2,,14.99
+phylum,Pyrrophycophyta,1605,133,8.29,1192,74.27,280,17.45,82.55,Research Collection of Patrick Keeling,44.42
+class,Chytridiomycetes,1600,1595,99.69,2,0.12,3,0.19,99.81,"National Institutes of Health, United States",0.25
+order,Peyssonneliales,1594,206,12.92,726,45.55,662,41.53,58.47,"University of New Brunswick, Fredericton",68.19
+class,Lycopodiopsida,1592,526,33.04,587,36.87,479,30.09,69.91,Museu Paraense Emilio Goeldi,15.77
+order,Raphidioptera,1567,71,4.53,102,6.51,1394,88.96,11.04,Centre for Biodiversity Genomics,82.13
+class,Dinophyceae,1557,86,5.52,1191,76.49,280,17.98,82.02,Research Collection of Patrick Keeling,45.73
+order,Bathynellacea,1544,1382,89.51,141,9.13,21,1.36,98.64,,8.16
+order,Capnodiales,1543,1421,92.09,15,0.97,107,6.93,93.07,Tromso University Museum,3.31
+order,Lamniformes,1530,824,53.86,463,30.26,243,15.88,84.12,"Save Our Seas Foundation, Shark Conservation Consortium",19.02
+order,Suberitida,1527,820,53.7,289,18.93,418,27.37,72.63,,18.21
+order,Dactylogyridea,1492,971,65.08,282,18.9,239,16.02,83.98,,16.02
+order,Ctenopoda,1484,1025,69.07,190,12.8,269,18.13,81.87,Centre for Biodiversity Genomics,13.68
+class,Sphagnopsida,1484,841,56.67,16,1.08,627,42.25,57.75,"Canadian Museum of Nature, Natural Heritage Collection",18.8
+order,Sphagnales,1484,841,56.67,16,1.08,627,42.25,57.75,"Canadian Museum of Nature, Natural Heritage Collection",18.8
+order,Chlamydomonadales,1482,1463,98.72,9,0.61,10,0.67,99.33,Environment and Climate Change Canada,0.4
+class,Sipuncula,1477,786,53.22,214,14.49,477,32.3,67.7,,12.93
+order,Embioptera,1471,144,9.79,122,8.29,1205,81.92,18.08,Centre for Biodiversity Genomics,78.04
+order,Echinorhynchida,1468,1106,75.34,351,23.91,11,0.75,99.25,,15.33
+class,Cycadopsida,1424,657,46.14,422,29.63,345,24.23,75.77,University of Johannesburg,48.53
+order,Diadematoida,1422,1011,71.1,343,24.12,68,4.78,95.22,University of Barcelona,18.07
+order,Cycadales,1422,657,46.2,422,29.68,343,24.12,75.88,University of Johannesburg,48.59
+order,Hymenostomatida,1416,1210,85.45,136,9.6,70,4.94,95.06,American Type Culture Collection,6.36
+class,Betaproteobacteria,1391,1023,73.54,0,0.0,368,26.46,73.54,No Voucher Tissue,18.91
+order,Crocodylia,1389,1258,90.57,123,8.86,8,0.58,99.42,Yale Peabody Museum,5.18
+order,Lumbriculida,1380,330,23.91,658,47.68,392,28.41,71.59,University of Gothenburg,31.3
+order,Pectinida,1353,458,33.85,266,19.66,629,46.49,53.51,,16.7
+order,Araucariales,1345,1206,89.67,41,3.05,98,7.29,92.71,"Government College University Lahore, Dr. Sultan Ahmad Herbarium",2.23
+order,Aquifoliales,1344,594,44.2,445,33.11,305,22.69,77.31,Forestry and Forest Products Research Institute,25.67
+order,Burkholderiales,1339,982,73.34,0,0.0,357,26.66,73.34,No Voucher Tissue,19.19
+order,Mazocraeidea,1324,364,27.49,126,9.52,834,62.99,37.01,University of Guelph,62.99
+order,Plectida,1321,358,27.1,493,37.32,470,35.58,64.42,,37.24
+order,Geophilomorpha,1314,411,31.28,226,17.2,677,51.52,48.48,Bavarian State Collection of Zoology,13.93
+order,Lucinida,1310,493,37.63,408,31.15,409,31.22,68.78,,29.24
+order,Polycladida,1304,487,37.35,182,13.96,635,48.7,51.3,Museo Nacional de Ciencias Naturales,20.94
+order,Atheliales,1276,1185,92.87,13,1.02,78,6.11,93.89,"University of Oslo, Natural History Museum",4.08
+order,Scalpellomorpha,1275,1088,85.33,73,5.73,114,8.94,91.06,Scripps Institution of Oceanography,1.8
+order,Plocamiales,1264,225,17.8,436,34.49,603,47.71,52.29,"University of New Brunswick, Fredericton",61.08
+order,Vitales,1252,345,27.56,432,34.5,475,37.94,62.06,Forestry and Forest Products Research Institute,16.53
+order,Siphonophorae,1244,498,40.03,291,23.39,455,36.58,63.42,,16.72
+order,Fucales,1227,604,49.23,308,25.1,315,25.67,74.33,"University of New Brunswick, Fredericton",30.24
+order,Cumacea,1221,119,9.75,265,21.7,837,68.55,31.45,Hakai Institute,18.84
+order,Amblypygi,1220,354,29.02,713,58.44,153,12.54,87.46,,48.03
+order,Gomphales,1220,492,40.33,329,26.97,399,32.7,67.3,"University of Oslo, Natural History Museum",24.92
+order,Amphinomida,1216,798,65.62,18,1.48,400,32.89,67.11,"El Colegio de la Frontera Sur, Unidad Chetumal",6.0
+phylum,Gastrotricha,1197,797,66.58,387,32.33,13,1.09,98.91,,32.25
+order,Dictyotales,1194,570,47.74,220,18.43,404,33.84,66.16,"University of New Brunswick, Fredericton",27.22
+class,Rhabditophora,1192,417,34.98,720,60.4,55,4.61,95.39,,59.48
+order,Synallactida,1179,956,81.09,89,7.55,134,11.37,88.63,A.V. Zhirmunsky National Scientific Center of Marine Biology (NSCMB FE,3.48
+order,Monhysterida,1162,138,11.88,836,71.94,188,16.18,83.82,,52.67
+order,Hildenbrandiales,1154,109,9.45,664,57.54,381,33.02,66.98,"University of New Brunswick, Fredericton",77.3
+order,Gobiesociformes,1147,802,69.92,141,12.29,204,17.79,82.21,Research Collection of Benjamin Victor,7.85
+order,Didelphimorphia,1119,436,38.96,565,50.49,118,10.55,89.45,Royal Ontario Museum,23.15
+order,Mermithida,1118,97,8.68,144,12.88,877,78.44,21.56,Centre for Biodiversity Genomics,78.0
+order,Callionymiformes,1116,477,42.74,320,28.67,319,28.58,71.42,"CSIRO, Australian National Fish Collection",10.57
+order,Onychopoda,1098,446,40.62,111,10.11,541,49.27,50.73,Centre for Biodiversity Genomics,30.97
+order,Strigiformes,1091,458,41.98,407,37.31,226,20.71,79.29,"Smithsonian Institution, National Museum of Natural History",5.13
+order,Aphragmophora,1088,718,65.99,197,18.11,173,15.9,84.1,,16.64
+phylum,Xenacoelomorpha,1087,438,40.29,626,57.59,23,2.12,97.88,,55.93
+order,Bacillariales,1059,653,61.66,263,24.83,143,13.5,86.5,Provasoli-Guillard National Center for Culture of Marine Phytoplankton,13.22
+class,Chondrostei,1054,506,48.01,270,25.62,278,26.38,73.62,Research Collection of Vadim Birstein,21.92
+order,Acipenseriformes,1054,506,48.01,270,25.62,278,26.38,73.62,Research Collection of Vadim Birstein,21.92
+order,Orthotrichales,1053,503,47.77,7,0.66,543,51.57,48.43,Naturalis Biodiversity Center,21.56
+order,Osmeriformes,1051,678,64.51,147,13.99,226,21.5,78.5,"Nagoya City University, Graduate School of Natural Sciences",4.0
+order,Sphaeropleales,1050,1015,96.67,14,1.33,21,2.0,98.0,Karunya Institute of Technology and Sciences,1.33
+order,Gruiformes,1046,544,52.01,379,36.23,123,11.76,88.24,Royal Ontario Museum,8.51
+order,Verrucariales,1042,726,69.67,20,1.92,296,28.41,71.59,"Brigham Young University, Herbarium of Non-Vascular Cryptogams",25.24
+order,Spinulosida,1020,315,30.88,141,13.82,564,55.29,44.71,Centre for Biodiversity Genomics,13.82
+order,Frullaniales,1016,958,94.29,1,0.1,57,5.61,94.39,"NTNU University Museum, Department of Natural History",2.46
+order,Euryalida,1015,463,45.62,233,22.96,319,31.43,68.57,British Antarctic Survey,21.38
+order,Nuculanida,1008,353,35.02,331,32.84,324,32.14,67.86,Deutsches Zentrum fuer Marine Biodiversitaetsforschung,24.01
+order,Tanaidacea,1007,389,38.63,236,23.44,382,37.93,62.07,"Smithsonian Institution, National Museum of Natural History",14.5

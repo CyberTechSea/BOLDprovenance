@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: >-
+  BOLDprovenance: record-level census of BOLD–INSDC repository overlap
+message: >-
+  If you use this software or the derived tables, please cite both this
+  record and the BOLD data package it analyses.
+type: software
+authors:
+  - given-names: Francesco Paolo
+    family-names: Patti
+    email: francesco.patti@szn.it
+    affiliation: Stazione Zoologica Anton Dohrn, Ischia Marine Centre
+    orcid: 'https://orcid.org/0000-0002-7975-2947'
+abstract: >-
+  Software and derived tables for partitioning every record of the BOLD public
+  data package into three provenance states: imported from INSDC, native to
+  BOLD but deposited into INSDC, and exclusive to BOLD. For the median
+  taxonomic class, 79% of BOLD records are also held by INSDC. Includes the
+  audit that adjudicates the provenance criterion, and a null simulation for
+  testing associations between ratios that share a denominator.
+keywords:
+  - DNA barcoding
+  - BOLD
+  - INSDC
+  - GenBank
+  - reference libraries
+  - data provenance
+  - biodiversity informatics
+license: MIT
+repository-code: 'https://github.com/CyberTechSea/BOLDprovenance'
+version: 1.0.0
+date-released: '2026-08-29'
+references:
+  - type: data
+    title: BOLD Public Data Package 30-Jun-2026
+    notes: doi.org/10.5883/DP-BOLD_Public.30-Jun-2026
