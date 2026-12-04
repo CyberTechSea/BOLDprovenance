@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: >-
-  BOLDprovenance: record-level census of BOLD–INSDC repository overlap
+  BOLDprovenance: census and independent verification of BOLD–INSDC overlap
 message: >-
   If you use this software or the derived tables, please cite both this
   record and the BOLD data package it analyses.
@@ -12,25 +12,49 @@ authors:
     affiliation: Stazione Zoologica Anton Dohrn, Ischia Marine Centre
     orcid: 'https://orcid.org/0000-0002-7975-2947'
 abstract: >-
-  Software and derived tables for partitioning every record of the BOLD public
-  data package into three provenance states: imported from INSDC, native to
-  BOLD but deposited into INSDC, and exclusive to BOLD. For the median
-  taxonomic class, 79% of BOLD records are also held by INSDC. Includes the
-  audit that adjudicates the provenance criterion, and a null simulation for
-  testing associations between ratios that share a denominator.
+  Two modules. The first partitions every record of the BOLD public data
+  package into three provenance states: imported from INSDC, native to BOLD
+  but deposited into INSDC, and exclusive to BOLD; for the median taxonomic
+  class, 79% of BOLD records are also held by INSDC. The second verifies that
+  partition against INSDC directly rather than inferring it from BOLD's
+  metadata, and measures what the overlap costs: 99.95% of accessions resolve,
+  but 18.37% of overlapping records that BOLD identifies to species return
+  below species level from a pooled reference library under the lowest common
+  ancestor rule. Estimates are design-based, reweighted to known stratum sizes.
 keywords:
   - DNA barcoding
+  - metabarcoding
   - BOLD
   - INSDC
   - GenBank
   - reference libraries
   - data provenance
+  - taxonomic assignment
+  - lowest common ancestor
   - biodiversity informatics
+  - reproducibility
 license: MIT
 repository-code: 'https://github.com/CyberTechSea/BOLDprovenance'
-version: 1.0.0
-date-released: '2026-08-29'
+version: 2.0.0
+date-released: '2026-12-04'
 references:
   - type: data
     title: BOLD Public Data Package 30-Jun-2026
-    notes: doi.org/10.5883/DP-BOLD_Public.30-Jun-2026
+    doi: 10.5883/DP-BOLD_Public.30-Jun-2026
+  - type: article
+    title: MEGAN analysis of metagenomic data
+    authors:
+      - family-names: Huson
+        given-names: Daniel H.
+      - family-names: Auch
+        given-names: Alexander F.
+      - family-names: Qi
+        given-names: Ji
+      - family-names: Schuster
+        given-names: Stephan C.
+    journal: Genome Research
+    volume: 17
+    start: 377
+    end: 386
+    year: 2007
+    doi: 10.1101/gr.5969107

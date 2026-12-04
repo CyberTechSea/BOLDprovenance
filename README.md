@@ -73,6 +73,105 @@ the analysis deliberately does not do. `docs/make_workflow_en.py` regenerates it
 
 ---
 
+## The verification module
+
+The census above infers overlap from BOLD's own metadata, which measures what
+one archive says about the relationship rather than the relationship. The
+scripts in `verification/` go and check, against INSDC itself, and then measure
+what the overlap costs a pipeline that queries a pooled library.
+
+| Script | Purpose |
+| --- | --- |
+| `sample_accessions.py` | Draws a stratified sample of records carrying an INSDC accession, in one streaming pass, with a fixed seed. Also classifies what the `insdc_acs` field actually contains |
+| `verify_insdc.py` | Resolves each accession at INSDC through E-utilities and compares organism, accession version, dates and sequence. Resumable; `--selftest` exercises every parser without a network |
+| `recheck_sequences.py` | Re-evaluates only the records a previous run called different, without re-querying the rest |
+| `report_insdc.py` | Describes the **sample**. Not population estimates — see the caution below |
+| `estimate_weighted.py` | Design-based estimates for the whole frame, with standard errors |
+| `build_lineage.py` | Reads BOLD's whole taxonomic ladder for the sampled records out of the data package: phylum to subspecies, plus `identification_rank` and `taxid` |
+| `ncbi_lineage.py` | Fetches NCBI's lineage for every taxid the verification returned, resolving merged identifiers so that each record joins. Resumable; `--selftest` exercises the parser without a network |
+| `lca_assignment.py` | What a pooled library returns under the lowest common ancestor rule (Huson et al. 2007), computed from the two lineages, per class and overall |
+| `figure_lca.py` | Draws the figure from `lca_assignment.py`'s outputs, so the figure cannot disagree with the numbers |
+
+### Running it
+
+```bash
+cd verification
+
+# 0. check the parsers (1 second, no network)
+python3 verify_insdc.py --selftest
+python3 ncbi_lineage.py x --selftest
+python3 lca_assignment.py --selftest
+
+# 1. draw the sample (~1 minute over the data package)
+python3 sample_accessions.py ../BOLD_Public.30-Jun-2026.parquet \
+    --uniform 5000 --per-cell 150 --out sample.csv
+
+# 2. query INSDC. Smoke-test first: it confirms the API key and the network
+#    path before committing to the full run, which takes about half an hour
+python3 verify_insdc.py sample.csv --limit 200 --out smoke.jsonl
+python3 verify_insdc.py sample.csv --out verified.jsonl
+
+# 3. repair the sequence comparison of an older run, if needed
+python3 recheck_sequences.py verified.jsonl sample.csv --out verified2.jsonl
+
+# 4. both taxonomic lineages. BOLD's comes out of the data package; NCBI's
+#    is one request per 200 taxids, a couple of minutes
+python3 build_lineage.py sample.csv ../BOLD_Public.30-Jun-2026.parquet \
+    -o lineage.csv
+python3 ncbi_lineage.py verified2.jsonl -o ncbi_lineage.csv
+
+# 5. estimates and the lowest-common-ancestor result
+python3 estimate_weighted.py verified2.jsonl ../data/frame_counts.json
+python3 lca_assignment.py verified2.jsonl lineage.csv \
+    ../data/frame_counts.json --ncbi ncbi_lineage.csv \
+    --out-class ../data/lca_by_class.csv --out-summary ../data/lca_summary.json
+python3 figure_lca.py ../data/lca_summary.json ../data/lca_by_class.csv \
+    --out ../docs/fig_lca.png
+
+# Steps 1 to 4 need the data package and a network. From the deposited data
+# alone, step 5 reproduces every number in the paper on its own.
+```
+
+An NCBI API key in `api_NCBI_Key.txt` raises the rate limit from 3 to 10
+requests a second; without one the scripts throttle themselves accordingly. The
+key is never written to the output.
+
+### A caution about which numbers to quote
+
+The small strata are **over-sampled on purpose**, so that each can be estimated
+in its own right. An unweighted percentage over the pooled sample is therefore
+an artefact of the design, not a population estimate. `report_insdc.py`
+describes the sample and is for inspection; `estimate_weighted.py` and
+`lca_assignment.py` reweight each stratum by its known size in the data package
+and are what any published figure should come from. The difference is not
+small: the raw sequence-disagreement rate on this data is 10.6% and the
+weighted estimate 2.79%.
+
+### What it found
+
+| | Estimate |
+| --- | ---: |
+| Accessions that resolve at INSDC | 99.95% (± 0.03) |
+| Identical species name, where both archives have one | 77.90% (± 1.00) |
+| INSDC record revised past version .1 | 0.25% (± 0.08) |
+| Sequences genuinely differing | 2.79% (± 0.27) |
+| **Records returning below species level from a pooled library** | **18.37% (± 0.94)** |
+| the same, excluding every record BOLD flags as withdrawn | 12.81% (± 0.97) |
+| the same, restricted to identical sequences | 14.73% (± 0.98) |
+
+The last row is the strict form of the claim. Pipelines that rank by bit score
+fall back to a lowest common ancestor only on ties, and two copies carrying the
+same sequence tie exactly: same bit score, same percent identity, same alignment
+length. Where BOLD's barcode merely sits inside a longer INSDC record the
+alignment length differs and the tie is not exact, so that subset is estimated
+apart. It makes almost no difference, which is the useful part.
+
+`CHANGELOG.md` records two bugs found after the first full run, both of which
+changed results silently rather than failing, and both of which now have
+regression tests.
+
+---
+
 ## How provenance is determined
 
 A record counts as **imported** when its `inst` field declares INSDC origin
@@ -103,6 +202,9 @@ contains the full output including worked examples of each cell.
 | `data/bidirectional_coi.csv` | The same, restricted to COI |
 | `data/bcdm_census.csv` | Per-taxon census with COI-restricted counts and import dates |
 | `data/audit_mined.json` | Provenance-criterion audit, with examples |
+| `data/frame_counts.json` | Stratum sizes in the full package, used to reweight the sample |
+| `data/lca_by_class.csv` | Per-class degradation under a pooled library, and the rank each falls to |
+| `data/lca_summary.json` | The weighted estimates the figure is drawn from |
 
 Key columns in `bidirectional.csv`:
 
@@ -152,8 +254,11 @@ and are provided so that the figures can be checked without downloading 2.4 GB.
 
 ## Citation
 
-> Patti, F. P. (2026). BOLDprovenance: a record-level census of BOLD–INSDC
-> repository overlap. Zenodo. https://doi.org/*to insert*
+> Patti, F. P. (2026). BOLDprovenance: census and independent verification of
+> BOLD–INSDC overlap. Zenodo. https://doi.org/10.5281/zenodo.22178810
+
+That is the concept DOI and always resolves to the current version. To cite the
+exact version your numbers came from, use the version DOI shown on that record.
 
 Please also cite the BOLD data package, which is the source of every count, and
 the archives themselves if you use their data.
@@ -167,7 +272,8 @@ the archives themselves if you use their data.
 - Nakazato, T. & Jinbo, U. *Front. Ecol. Evol.* **10**, 966605 (2022).
 - Weigand, H. et al. *Sci. Total Environ.* **678**, 499–524 (2019).
 - Ratnasingham, S. & Hebert, P. D. N. *Mol. Ecol. Notes* **7**, 355–364 (2007).
-- Sayers, E. W. et al. *Nucleic Acids Res.* **50**, D20–D26 (2022).
+- Arita, M., Karsch-Mizrachi, I. & Cochrane, G. *Nucleic Acids Res.* **49**, D121–D124 (2021).
+- Huson, D. H., Auch, A. F., Qi, J. & Schuster, S. C. *Genome Res.* **17**, 377–386 (2007).
 
 ---
 

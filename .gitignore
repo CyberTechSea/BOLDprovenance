@@ -1,0 +1,17 @@
+# macOS and Python noise
+.DS_Store
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Data packages: large, downloaded, carry their own DOI
+*.parquet
+*.tsv
+*.tsv.gz
+
+# Verification run artefacts: large, regenerable from the deposited scripts
+sample.csv
+lineage.csv
+verified*.jsonl
+smoke.jsonl
+*.bak

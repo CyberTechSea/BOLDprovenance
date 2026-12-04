@@ -1,0 +1,59 @@
+{
+  "title": "BOLDprovenance: census and independent verification of BOLD–INSDC overlap",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "2.0.0",
+  "creators": [
+    {
+      "name": "Patti, Francesco Paolo",
+      "affiliation": "Stazione Zoologica Anton Dohrn, Ischia Marine Centre",
+      "orcid": "0000-0002-7975-2947"
+    }
+  ],
+  "keywords": [
+    "DNA barcoding",
+    "metabarcoding",
+    "BOLD",
+    "INSDC",
+    "GenBank",
+    "reference libraries",
+    "data provenance",
+    "taxonomic assignment",
+    "lowest common ancestor",
+    "biodiversity informatics",
+    "reproducibility"
+  ],
+  "description": "<p>Two modules. The first partitions every record of the BOLD public data package into three provenance states: imported from INSDC, native to BOLD but deposited into INSDC, and exclusive to BOLD. Across the 95 taxonomic classes with at least 1,000 records, a median of 79% of BOLD records are also present in INSDC.</p><p>The second verifies that partition against INSDC itself, rather than inferring it from BOLD's metadata, and measures what the overlap costs. 99.95% of BOLD's INSDC accessions resolve, so the census holds; but 18.37% of overlapping records that BOLD identifies to species return below species level from a pooled reference library under the lowest common ancestor rule used by metabarcoding pipelines.</p><p>Computed from the BOLD Public Data Package snapshot of 30 June 2026. Estimates are design-based, reweighted to known stratum sizes.</p>",
+  "related_identifiers": [
+    {
+      "relation": "isDerivedFrom",
+      "identifier": "10.5883/DP-BOLD_Public.30-Jun-2026",
+      "scheme": "doi"
+    },
+    {
+      "relation": "cites",
+      "identifier": "10.1101/gr.5969107",
+      "scheme": "doi"
+    },
+    {
+      "relation": "cites",
+      "identifier": "10.1371/journal.pone.0231814",
+      "scheme": "doi"
+    },
+    {
+      "relation": "cites",
+      "identifier": "10.3897/mbmg.10.174450",
+      "scheme": "doi"
+    },
+    {
+      "relation": "cites",
+      "identifier": "10.3897/mbmg.8.128689",
+      "scheme": "doi"
+    },
+    {
+      "relation": "compiles",
+      "identifier": "10.5281/zenodo.22181406",
+      "scheme": "doi"
+    }
+  ]
+}
